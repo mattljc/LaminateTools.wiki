@@ -9,9 +9,11 @@ A user can interact with LaminateTools in two ways:
 * Use XML documents to be read into LaminateTools. The results are generated and then written back into the same XML file. This interface is the only one available to people using the standalone `.exe` and `.app` files.
 * *A GUI is planned but is almost certainly a long way off for now.*
 
-Each module uses its own format although many of the tags, such as `<material ... \>` are reused.
+Each module uses its own format although many of the tags, such as `<material ... \>` are reused. In all cases the root tag specifies which module to use.
 
 ## LaminateTools-Constants
+Root | `<constants ...> </constants>
+Options | `type`
 
 ## LaminateTools-Strength
 
