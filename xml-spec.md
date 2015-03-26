@@ -12,7 +12,7 @@ A user can interact with LaminateTools in two ways:
 Each module uses its own format although many of the tags, such as `<material ... \>` are reused. In all cases the root tag specifies which module to use.
 
 ## LaminateTools-Constants
-Root | `<constants ...> </constants>
+Root | `<constants ...> </constants>`
 Options | `type`
 
 ## LaminateTools-Strength
