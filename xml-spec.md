@@ -4,7 +4,7 @@ For an introduction to what XML is and how to use it see [this tutorial](http://
 
 TL;DR XML is a simple means of writing documents that a human can understand, while still being simple to parse for a machine. 
 
-The XML interface offers a subset of the full LaminateTools functionality. See user stories for the rationale. 
+The XML interface offers a subset of the full LaminateTools functionality. See [[User Stories|user-stories]] for the rationale. 
 * Input lamina material properties.
 * Input a ply-stack.
 * Input loading conditions.
