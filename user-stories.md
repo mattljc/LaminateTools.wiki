@@ -1,4 +1,3 @@
-# User Stories
 This design document outlines the anticipated use cases for LaminateTools. 
 
 
