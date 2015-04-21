@@ -1,5 +1,3 @@
-# XML Specification
-
 For an introduction to what XML is and how to use it see [this tutorial](http://www.w3schools.com/xml/).
 
 TL;DR XML is a simple means of writing documents that a human can understand, while still being simple to parse for a machine. 
